@@ -1,0 +1,6 @@
+com\question\QuestionService\Service\QuestionService.class
+com\question\QuestionService\ServiceImpl\QuestionServiceImpl.class
+com\question\QuestionService\Entity\QuestionEntity.class
+com\question\QuestionService\Repository\QuestionRepository.class
+com\question\QuestionService\QuestionServiceApplication.class
+com\question\QuestionService\Controller\QuestionController.class
